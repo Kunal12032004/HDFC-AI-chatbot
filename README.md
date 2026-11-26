@@ -1,4 +1,5 @@
 # HDFC Bank: Custom LLM Development Pipeline
+vedio explaination : https://drive.google.com/drive/folders/1RJX8ANBUI7w1T5z-Od0xfkN7qyEFU0pF?usp=sharing
 
 **An AI-powered conversational banking assistant using Fine-Tuned LLMs, Retrieval-Augmented Generation (RAG), and SQL-based data retrieval.**
 
